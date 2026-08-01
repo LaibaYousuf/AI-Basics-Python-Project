@@ -17,7 +17,7 @@ The repository also includes introductory notes on:
 ## Repository Contents
 
 - `student_information_system.py` – Python program for managing student information.
-- `Learning_Notes.md` – Beginner-friendly notes on AI, Machine Learning, Deep Learning, and Generative AI.
+- `AI_Explained.md` – Beginner-friendly notes on AI, Machine Learning, Deep Learning, and Generative AI.
 
 ---
 
@@ -70,4 +70,4 @@ This repository includes basic notes on:
 **Laiba Yousuf**
 
 Software Engineering Student  
-University of Management and Technology (UMT)
+
